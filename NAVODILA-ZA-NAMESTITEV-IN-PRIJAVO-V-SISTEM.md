@@ -20,6 +20,21 @@ $ pip install -r ./Project/requirements.txt
 
 # 3. Zagon projekta
 
+Premaknemo se v mapo System:
+
+$ cd System
+
+Začnemo docker z:
+
+$ docker-compose up -d
+
+Potem se premaknemo v mapo Project z:
+
+$ cd ..
+$ cd Project
+
+
+
 
 
 
