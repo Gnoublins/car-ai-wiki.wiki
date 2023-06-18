@@ -6,37 +6,37 @@ Prenesemo GitHub repository na lokalno napravo z uporabo git clone.
 
 Ustvari virtualno okolje:
 
-$ python3 -m venv .venv
+`$ python3 -m venv .venv`
 
 
 Aktiviraj virtualno okolje:
 
-$ source .venv/bin/activate
+`$ source .venv/bin/activate`
 
 
 Namesti potrebne knjižnice:
 
-$ pip install -r ./Project/requirements.txt
+`$ pip install -r ./Project/requirements.txt`
 
 # 3. Zagon projekta
 
 Premaknemo se v mapo System:
 
-$ cd System
+`$ cd System`
 
 Začnemo docker z:
 
-$ docker-compose up -d
+`$ docker-compose up -d`
 
 Potem se premaknemo v mapo Project z:
 
-$ cd ..
+`$ cd ..`
 
-$ cd Project
+`$ cd Project`
 
 Nato moramo zagnati vse python programe v terminalu:
 
-$ python sign_detection.py & python pro_video.py & python obstacles_detection.py & python con_visualization.py
+`$ python sign_detection.py & python pro_video.py & python obstacles_detection.py & python con_visualization.py`
 
 # PRIJAVA V SISTEM
 
