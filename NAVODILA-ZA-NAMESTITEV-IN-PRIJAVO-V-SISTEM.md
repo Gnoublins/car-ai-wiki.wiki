@@ -16,7 +16,7 @@ $ source .venv/bin/activate
 
 Namesti potrebne knjižnice:
 
-$ pip install ./Project/requirements.txt
+$ pip install -r ./Project/requirements.txt
 
 # 3. Zagon projekta
 
