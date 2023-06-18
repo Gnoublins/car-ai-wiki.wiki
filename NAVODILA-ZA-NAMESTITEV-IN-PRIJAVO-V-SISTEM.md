@@ -34,6 +34,14 @@ $ cd ..
 
 $ cd Project
 
+Nato moramo zagnati vse python programe v terminalu:
+
+$ python sign_detection.py & python pro_video.py & python obstacles_detection.py & python con_visualization.py
+
+# PRIJAVA V SISTEM
+
+V naš sistem je prijava samo skozi isto prijavo kot v lokalni računalnik npr. Windows login
+
 
 
 
