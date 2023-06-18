@@ -31,6 +31,7 @@ $ docker-compose up -d
 Potem se premaknemo v mapo Project z:
 
 $ cd ..
+
 $ cd Project
 
 
