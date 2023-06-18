@@ -4,7 +4,7 @@
 
 [poročila o meritvah - prepoznava znakov.zip](https://github.com/Gnoublins/car-ai-wiki/files/11781788/porocila.o.meritvah.-.prepoznava.znakov.zip)
 
-[Porocilo_o_meritvah_ovire.zip](https://github.com/Gnoublins/car-ai-wiki/files/11782244/Porocilo_o_meritvah_ovire.zip)
+[Porocilo_o_meritvah - ovire.zip](https://github.com/Gnoublins/car-ai-wiki/files/11782244/Porocilo_o_meritvah_ovire.zip)
 
 [Diagnostika_sistema_porocilo.pdf](https://github.com/Gnoublins/car-ai-wiki/files/11781789/Diagnostika_sistema_porocilo.pdf)
 
