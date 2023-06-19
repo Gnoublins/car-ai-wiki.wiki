@@ -14,6 +14,6 @@ Z mikrofonom bomo zajemali zvoke znotraj kabine in preverjali morebitno prekomer
 
 # Sistemske zahteve
 
-Za uporabo funkcionalnosti potrebujemo vsaj 32 GB delovnega spomina in procesor z 6 jedri ter 12 nitmi. 
+Za uporabo funkcionalnosti potrebujemo vsaj 32 GB delovnega spomina in procesor z 6 jedri ter 12 nitmi npr. i5
 
 
