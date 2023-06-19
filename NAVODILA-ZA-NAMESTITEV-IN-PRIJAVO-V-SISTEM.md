@@ -11,12 +11,12 @@ Ustvari virtualno okolje:
 
 Aktiviraj virtualno okolje:
 
-`$ source .venv/bin/activate`
+`$ .venv/bin/activate`
 
 
 Namesti potrebne knjižnice:
 
-`$ pip install -r ./Project/requirements.txt`
+`$ pip install -r .\Project\requirements.txt`
 
 # 3. Zagon projekta
 
