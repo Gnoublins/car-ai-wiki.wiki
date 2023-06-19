@@ -6,6 +6,8 @@
 
 [Porocilo_o_meritvah - ovire.zip](https://github.com/Gnoublins/car-ai-wiki/files/11782244/Porocilo_o_meritvah_ovire.zip)
 
+[porocilaOMeritvah-prekomernaGlasnost.zip](https://github.com/Gnoublins/car-ai-wiki/files/11789993/porocilaOMeritvah-prekomernaGlasnost.zip)
+
 [Diagnostika_sistema_porocilo.pdf](https://github.com/Gnoublins/car-ai-wiki/files/11781789/Diagnostika_sistema_porocilo.pdf)
 
 [SPO__45_kafka.pdf](https://github.com/Gnoublins/car-ai-wiki/files/11781795/SPO__45_kafka.pdf)
